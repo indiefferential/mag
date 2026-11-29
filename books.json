@@ -1,5 +1,15 @@
 [
 	{
+    "slug": "wnnov7",
+    "title": "WN — Nov 7",
+    "type": "images",
+    "folder": "books/wnnov7/pages",
+    "totalPages": 34,
+    "ext": "jpg",
+    "pattern": "page{n}",
+    "cover": "books/wnnov7/pages/page01.jpg"
+  },	
+	{
     "slug": "wnnov6",
     "title": "WN — Nov 6",
     "type": "images",
